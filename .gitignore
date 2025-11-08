@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Taichi
+.taichi/
+*.tcb
+*.ti_cache/
+
+# Output files
+output/frames/*.png
+output/videos/*.mp4
+output/*.mp4
+output/*.avi
+*.png
+*.jpg
+*.jpeg
+*.mp4
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Profiling
+*.prof
+*.lprof
+
+# Don't ignore example outputs
+!output/README.md
+
+# Keep directory structure
+!output/frames/.gitkeep
+!output/videos/.gitkeep

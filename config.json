@@ -1,0 +1,63 @@
+{
+  "presets": {
+    "LOW": {
+      "particle_count": 10000,
+      "resolution": [640, 360],
+      "render_samples": 1,
+      "trail_length": 4
+    },
+    "MEDIUM": {
+      "particle_count": 50000,
+      "resolution": [960, 540],
+      "render_samples": 2,
+      "trail_length": 8
+    },
+    "HIGH": {
+      "particle_count": 100000,
+      "resolution": [1280, 720],
+      "render_samples": 4,
+      "trail_length": 12
+    }
+  },
+  "default_preset": "MEDIUM",
+  "physics": {
+    "G": 15.0,
+    "dt": 0.008,
+    "time_scale": 1.0,
+    "n2_threshold": 20000,
+    "softening": 0.05,
+    "integrator": "rk2",
+    "mode": "particle",
+    "drag_coefficient": 0.0
+  },
+  "blackhole": {
+    "initial_mass": 5000.0,
+    "position": [0.0, 0.0, 0.0],
+    "horizon_radius": 0.8,
+    "photon_radius": 2.0,
+    "spin": 0.0
+  },
+  "particles": {
+    "initial_cluster_radius": 12.0,
+    "initial_velocity_scale": 0.8,
+    "orbital_randomness": 0.15,
+    "flare_particles_per_consumption": 15,
+    "flare_lifetime": 0.8
+  },
+  "render": {
+    "splat_radius": 2.0,
+    "emission_boost_distance": 3.0,
+    "emission_boost_factor": 5.0,
+    "enable_lensing": true,
+  "enable_trails": true,
+  "auto_tune_for_high_particles": true,
+    "background_color": [0.0, 0.0, 0.05],
+    "camera_distance": 15.0,
+    "fov": 60.0
+  },
+  "output": {
+    "frames_dir": "output/frames",
+    "frame_format": "png",
+    "ffmpeg_command": "ffmpeg -framerate 60 -i output/frames/frame_%04d.png -c:v libx264 -pix_fmt yuv420p -crf 18 output/blackhole.mp4"
+  }
+}
